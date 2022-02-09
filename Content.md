@@ -1,4 +1,4 @@
-# 
+# General Content Structure
 Use this layout for structuring page content.
 
 - Use `<h1>` tag for the page title
