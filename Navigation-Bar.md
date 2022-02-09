@@ -25,3 +25,16 @@ This is not yet finished.
     </div>
   </nav>
 ```
+
+# Full-width Navigation Dropdowns
+```html
+<li class="nav-item dropdown px-3 position-static">
+  <a class="nav-link text-light active" href="#" data-bs-toggle="dropdown">
+    <!-- Navigation Item Label -->
+  </a>
+
+  <div class="dropdown-menu w-100 m-0 p-4 bg-light border-0 rounded-0 rounded-bottom shadow">
+    <!-- Dropdown Contents -->
+  </div>
+</li>
+```
