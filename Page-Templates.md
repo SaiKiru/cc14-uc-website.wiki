@@ -28,3 +28,18 @@
 
 </html>
 ```
+
+# Content Wrappers
+## Base Padded content
+```html
+<div class="p-3 p-md-4 p-lg-5">
+  <!-- Contents -->
+</div>
+```
+
+## Single Article Page
+```html
+<div class="p-3 p-md-4 p-lg-5 col-sm-11 col-md-10 col-lg-9 col-xl-8 mx-auto">
+  <!-- Contents -->
+</div>
+```
