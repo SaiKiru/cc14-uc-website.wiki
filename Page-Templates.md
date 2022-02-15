@@ -43,3 +43,9 @@
   <!-- Contents -->
 </div>
 ```
+
+# Etc
+## favicon
+```html
+<link rel="icon" type="image/x-icon" href="/cc14-uc-website/favicon.ico">
+```
