@@ -20,3 +20,9 @@ This keeps our website theme consistent. Paste the following code __INSIDE__ the
 ```html
 <link href="css/colors.css" rel="stylesheet">
 ```
+
+## Import custom icons
+Paste the following code __INSIDE__ the `<head>` tag and __AFTER__ the Bootstrap import:
+```html
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+```
