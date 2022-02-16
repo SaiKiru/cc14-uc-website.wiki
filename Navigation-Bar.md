@@ -242,6 +242,13 @@
                 </a>
               </div>
             </div>
+
+            <hr />
+
+            <a href="/cc14-uc-website/enrollment/scholarship.html" role="button"
+              class="btn btn-link text-primary fw-bold text-decoration-none d-block mx-auto my-1 py-2">
+              I want to apply for a scholarship.
+            </a>
           </div>
         </li>
 
@@ -376,6 +383,11 @@
                     and
                     students is greatly emphasized to attain the institution&apos;s vision, mission, and objectives.
                   </p>
+
+                  <a href="/cc14-uc-website/research/university-research-thrust.html" role="button"
+                    class="btn btn-link border-primary text-primary fw-bold text-decoration-none text-start d-block my-1 py-2">
+                    Read More
+                  </a>
                 </div>
               </div>
               <div class="col-md-6">
