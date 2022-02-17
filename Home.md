@@ -18,7 +18,7 @@ Paste the following code __INSIDE__ the `<body>` tag and __AFTER__ all content:
 ## Style override
 This keeps our website theme consistent. Paste the following code __INSIDE__ the `<head>` tag and __AFTER__ the Bootstrap import:
 ```html
-<link href="css/colors.css" rel="stylesheet">
+<link href="/css/styles.css" rel="stylesheet">
 ```
 
 ## Import custom icons
